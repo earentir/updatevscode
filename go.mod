@@ -3,7 +3,7 @@ module updatevscode
 go 1.26.0
 
 require (
-	github.com/klauspost/compress v1.18.2
+	github.com/klauspost/compress v1.20.2
 	github.com/spf13/cobra v1.10.2
 	gopkg.in/yaml.v3 v3.0.1
 )
